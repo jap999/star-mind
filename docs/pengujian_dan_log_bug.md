@@ -28,10 +28,10 @@ Diukur pada laptop pengembang, jendela 1280×720, *renderer* Compatibility, V-Sy
 
 | Parameter | Hasil |
 |---|---|
-| Waktu muat sampai layar mulai | ±1,7 detik (termasuk *start-up* mesin Godot) |
-| Waktu memunculkan Kabut Lupa | sebelum: ±254 ms (game tersendat); sesudah: 0,6–0,8 ms |
-| FPS rata-rata dengan *culling* animasi bintang di luar layar (4 kali ukur) | 104–117 FPS, rata-rata 113 FPS |
-| FPS rata-rata tanpa *culling* (4 kali ukur) | 91–104 FPS, rata-rata 99 FPS; *culling* menaikkan FPS rata-rata ±14% (rentang 5–26%) |
+| Waktu muat sampai layar mulai | 1,7–2,7 detik (termasuk *start-up* mesin Godot) |
+| Waktu memunculkan Kabut Lupa | sebelum: ±254 ms (game tersendat); sesudah: 0,5–0,8 ms |
+| FPS rata-rata dengan *culling* animasi bintang di luar layar (5 kali ukur) | 104–117 FPS, rata-rata 112 FPS |
+| FPS rata-rata tanpa *culling* (5 kali ukur) | 91–104 FPS, rata-rata 100 FPS; *culling* menaikkan FPS rata-rata ±12% (rentang 5–26%) |
 | Ukuran audio setelah impor (kompresi QOA) | 3,1 MB berkas WAV menjadi ±0,7 MB |
 | Suara bersamaan | dibatasi 8 pemutar SFX (*pool*) |
 
@@ -58,7 +58,7 @@ Setelah perbaikan B04, tidak ada panel yang terpotong. Tangkapan layar ada di fo
 
 | ID | Jenis (P14) | Gejala | Penyebab | Perbaikan | Status dan bukti |
 |---|---|---|---|---|---|
-| B01 | *Performance bug* | Game tersendat ±254 ms saat Kabut Lupa pertama muncul | 24 *frame* sprite kabut 96×96 dengan *noise* dibuat dengan GDScript saat game berjalan | Sprite dibuat sekali oleh `bake_assets.gd` menjadi *sprite sheet* PNG dan SpriteFrames .tres | Selesai; 0,6–0,8 ms |
+| B01 | *Performance bug* | Game tersendat ±254 ms saat Kabut Lupa pertama muncul | 24 *frame* sprite kabut 96×96 dengan *noise* dibuat dengan GDScript saat game berjalan | Sprite dibuat sekali oleh `bake_assets.gd` menjadi *sprite sheet* PNG dan SpriteFrames .tres | Selesai; 0,5–0,8 ms |
 | B02 | *Memory bug* | Peringatan "ObjectDB instance leaked" saat game ditutup | *Playback* audio masih berjalan ketika game keluar | Fungsi `shutdown()`: simpan progres, hentikan semua audio, tunggu 2 *frame*, lalu keluar; penutupan jendela ditangani sendiri | Selesai; 0 kebocoran (run berjendela, `--verbose`) |
 | B03 | *Audio bug* | Musik latar diam setelah 8 detik; dengung kabut hilang setelah 2 detik | `save_to_wav()` tidak menyimpan titik *loop*, dan impor "Detect from WAV" menganggapnya tidak berulang | Setelan impor `edit/loop_mode = Forward` untuk 7 berkas | Selesai; diuji otomatis |
 | B04 | *UI bug* | Panel Badai Sinaps, Napas Tenang, dan Jeda terpotong di kiri atas | `set_anchors_preset()` dipanggil setelah panel masuk pohon adegan, sehingga posisi lama dipertahankan | `set_anchors_preset(PRESET_CENTER, true)` | Selesai; 3 resolusi |
