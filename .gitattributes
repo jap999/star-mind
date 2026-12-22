@@ -1,0 +1,4 @@
+# Normalisasi akhir baris (rekomendasi Godot)
+* text=auto eol=lf
+*.png binary
+*.wav binary

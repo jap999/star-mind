@@ -1,0 +1,177 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/percikan_diam.png" id="1_diam"]
+[ext_resource type="Texture2D" path="res://assets/sprites/percikan_terbang.png" id="2_terbang"]
+[ext_resource type="Texture2D" path="res://assets/sprites/percikan_menyalakan.png" id="3_menyalakan"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_diam_0"]
+atlas = ExtResource("1_diam")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_diam_1"]
+atlas = ExtResource("1_diam")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_diam_2"]
+atlas = ExtResource("1_diam")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_diam_3"]
+atlas = ExtResource("1_diam")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_diam_4"]
+atlas = ExtResource("1_diam")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_diam_5"]
+atlas = ExtResource("1_diam")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_terbang_0"]
+atlas = ExtResource("2_terbang")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_terbang_1"]
+atlas = ExtResource("2_terbang")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_terbang_2"]
+atlas = ExtResource("2_terbang")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_terbang_3"]
+atlas = ExtResource("2_terbang")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_terbang_4"]
+atlas = ExtResource("2_terbang")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_terbang_5"]
+atlas = ExtResource("2_terbang")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_0"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_1"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_2"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_3"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_4"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_5"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_6"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_7"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_8"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_menyalakan_9"]
+atlas = ExtResource("3_menyalakan")
+region = Rect2(576, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_diam_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_diam_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_diam_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_diam_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_diam_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_diam_5")
+}],
+"loop": true,
+"name": &"diam",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_terbang_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_terbang_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_terbang_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_terbang_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_terbang_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_terbang_5")
+}],
+"loop": true,
+"name": &"terbang",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_menyalakan_9")
+}],
+"loop": false,
+"name": &"menyalakan",
+"speed": 9.0
+}]

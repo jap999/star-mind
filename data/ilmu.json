@@ -1,0 +1,1801 @@
+{
+ "domains": [
+  {
+   "k": "kes",
+   "name": "Kedokteran & Kesehatan",
+   "glyph": "✚",
+   "hue": 350,
+   "desc": "Tubuh manusia, penyakit, dan cara menyembuhkan serta mencegahnya",
+   "items": [
+    {
+     "name": "Ilmu Penyakit Dalam",
+     "desc": "Diagnosis dan terapi penyakit organ dalam pada orang dewasa"
+    },
+    {
+     "name": "Ilmu Bedah",
+     "desc": "Menangani penyakit dan cedera melalui operasi"
+    },
+    {
+     "name": "Pediatri",
+     "desc": "Kesehatan bayi, anak, dan remaja"
+    },
+    {
+     "name": "Obstetri & Ginekologi",
+     "desc": "Kehamilan, persalinan, dan kesehatan reproduksi perempuan"
+    },
+    {
+     "name": "Kardiologi",
+     "desc": "Jantung dan pembuluh darah"
+    },
+    {
+     "name": "Neurologi",
+     "desc": "Penyakit otak, saraf tepi, dan sumsum tulang belakang"
+    },
+    {
+     "name": "Psikiatri",
+     "desc": "Gangguan jiwa beserta diagnosis dan terapinya"
+    },
+    {
+     "name": "Onkologi",
+     "desc": "Kanker: penyebab, deteksi, dan pengobatannya"
+    },
+    {
+     "name": "Dermatologi",
+     "desc": "Kulit, rambut, dan kuku"
+    },
+    {
+     "name": "Oftalmologi",
+     "desc": "Mata dan gangguan penglihatan"
+    },
+    {
+     "name": "Otorinolaringologi (THT)",
+     "desc": "Telinga, hidung, dan tenggorokan"
+    },
+    {
+     "name": "Radiologi",
+     "desc": "Pencitraan medis seperti rontgen, CT, dan MRI"
+    },
+    {
+     "name": "Anestesiologi",
+     "desc": "Pembiusan dan penanganan nyeri"
+    },
+    {
+     "name": "Patologi",
+     "desc": "Mekanisme penyakit lewat jaringan, sel, dan cairan tubuh"
+    },
+    {
+     "name": "Farmakologi",
+     "desc": "Cara obat bekerja dan berinteraksi di dalam tubuh"
+    },
+    {
+     "name": "Farmasi",
+     "desc": "Peracikan, mutu, dan penggunaan obat yang aman"
+    },
+    {
+     "name": "Epidemiologi",
+     "desc": "Pola sebaran dan penyebab penyakit di populasi"
+    },
+    {
+     "name": "Kesehatan Masyarakat",
+     "desc": "Mencegah penyakit dan meningkatkan kesehatan komunitas"
+    },
+    {
+     "name": "Ilmu Gizi",
+     "desc": "Zat makanan dan pengaruhnya pada kesehatan"
+    },
+    {
+     "name": "Kedokteran Gigi",
+     "desc": "Gigi, gusi, dan rongga mulut"
+    },
+    {
+     "name": "Ilmu Keperawatan",
+     "desc": "Asuhan dan pendampingan pasien secara menyeluruh"
+    },
+    {
+     "name": "Kebidanan",
+     "desc": "Pendampingan kehamilan, persalinan, dan masa nifas"
+    },
+    {
+     "name": "Geriatri",
+     "desc": "Kesehatan dan perawatan lanjut usia"
+    },
+    {
+     "name": "Endokrinologi",
+     "desc": "Hormon dan kelenjar penghasilnya"
+    },
+    {
+     "name": "Kedokteran Olahraga",
+     "desc": "Kebugaran, performa, dan cedera akibat olahraga"
+    },
+    {
+     "name": "Fisioterapi",
+     "desc": "Memulihkan gerak dan fungsi tubuh"
+    },
+    {
+     "name": "Terapi Okupasi",
+     "desc": "Membantu orang kembali mandiri dalam aktivitas sehari-hari"
+    },
+    {
+     "name": "Kedokteran Forensik",
+     "desc": "Ilmu kedokteran untuk kepentingan hukum dan peradilan"
+    },
+    {
+     "name": "Toksikologi",
+     "desc": "Racun, dosis berbahaya, dan efeknya pada makhluk hidup"
+    },
+    {
+     "name": "Kedokteran Tropis",
+     "desc": "Penyakit khas daerah tropis seperti malaria dan demam berdarah"
+    },
+    {
+     "name": "Kedokteran Darurat",
+     "desc": "Penanganan cepat kondisi gawat darurat"
+    },
+    {
+     "name": "Kesehatan Kerja",
+     "desc": "Keselamatan dan kesehatan di lingkungan kerja"
+    },
+    {
+     "name": "Hematologi",
+     "desc": "Darah dan organ pembentuk darah"
+    },
+    {
+     "name": "Nefrologi",
+     "desc": "Ginjal dan gangguannya"
+    }
+   ]
+  },
+  {
+   "k": "tek",
+   "name": "Teknik & Rekayasa",
+   "glyph": "⚙︎",
+   "hue": 18,
+   "desc": "Merancang, membangun, dan menjaga sistem buatan manusia",
+   "items": [
+    {
+     "name": "Teknik Sipil",
+     "desc": "Bangunan, jalan, jembatan, dan bendungan"
+    },
+    {
+     "name": "Teknik Mesin",
+     "desc": "Mesin, energi gerak, dan sistem mekanis"
+    },
+    {
+     "name": "Teknik Elektro",
+     "desc": "Listrik, sistem tenaga, dan sinyal"
+    },
+    {
+     "name": "Elektronika",
+     "desc": "Rangkaian dan komponen semikonduktor"
+    },
+    {
+     "name": "Teknik Kimia",
+     "desc": "Proses industri yang mengubah bahan mentah menjadi produk"
+    },
+    {
+     "name": "Teknik Industri",
+     "desc": "Efisiensi sistem produksi yang melibatkan manusia dan mesin"
+    },
+    {
+     "name": "Teknik Material",
+     "desc": "Merancang, membuat, dan menguji material baru"
+    },
+    {
+     "name": "Metalurgi",
+     "desc": "Logam, paduan, dan cara mengolahnya"
+    },
+    {
+     "name": "Teknik Dirgantara",
+     "desc": "Pesawat terbang, roket, dan wahana antariksa"
+    },
+    {
+     "name": "Teknik Perkapalan",
+     "desc": "Kapal dan bangunan lepas pantai"
+    },
+    {
+     "name": "Teknik Nuklir",
+     "desc": "Reaktor dan pemanfaatan energi nuklir"
+    },
+    {
+     "name": "Teknik Lingkungan",
+     "desc": "Air bersih, pengolahan limbah, dan pengendalian polusi"
+    },
+    {
+     "name": "Teknik Biomedis",
+     "desc": "Alat dan teknologi untuk kesehatan"
+    },
+    {
+     "name": "Teknik Pertambangan",
+     "desc": "Menggali dan mengolah mineral dari perut bumi"
+    },
+    {
+     "name": "Teknik Perminyakan",
+     "desc": "Eksplorasi dan produksi minyak serta gas bumi"
+    },
+    {
+     "name": "Mekatronika",
+     "desc": "Gabungan mekanik, elektronik, dan kendali komputer"
+    },
+    {
+     "name": "Robotika",
+     "desc": "Merancang, membangun, dan mengendalikan robot"
+    },
+    {
+     "name": "Teknik Kendali",
+     "desc": "Sistem otomatis yang bekerja dengan umpan balik"
+    },
+    {
+     "name": "Teknik Telekomunikasi",
+     "desc": "Mengirim informasi jarak jauh lewat kabel dan gelombang"
+    },
+    {
+     "name": "Nanoteknologi",
+     "desc": "Rekayasa materi pada skala nanometer"
+    },
+    {
+     "name": "Teknik Energi Terbarukan",
+     "desc": "Energi surya, angin, air, dan panas bumi"
+    },
+    {
+     "name": "Teknik Transportasi",
+     "desc": "Perencanaan lalu lintas dan sistem angkutan"
+    },
+    {
+     "name": "Arsitektur",
+     "desc": "Merancang bangunan dan ruang untuk manusia"
+    },
+    {
+     "name": "Perencanaan Wilayah & Kota",
+     "desc": "Tata ruang kota dan wilayah"
+    },
+    {
+     "name": "Bioteknologi",
+     "desc": "Memanfaatkan organisme hidup untuk teknologi dan industri"
+    },
+    {
+     "name": "Teknik Tekstil",
+     "desc": "Serat, benang, kain, dan proses pembuatannya"
+    },
+    {
+     "name": "Teknik Geomatika",
+     "desc": "Pengukuran dan pemetaan presisi tinggi"
+    },
+    {
+     "name": "Teknik Keselamatan",
+     "desc": "Mencegah kecelakaan dan kegagalan sistem"
+    }
+   ]
+  },
+  {
+   "k": "bum",
+   "name": "Ilmu Kebumian & Lingkungan",
+   "glyph": "♁",
+   "hue": 36,
+   "desc": "Planet Bumi: batuan, air, udara, iklim, dan bencana",
+   "items": [
+    {
+     "name": "Geologi",
+     "desc": "Batuan, struktur, dan sejarah panjang Bumi"
+    },
+    {
+     "name": "Mineralogi",
+     "desc": "Mineral serta sifat fisik dan kimianya"
+    },
+    {
+     "name": "Petrologi",
+     "desc": "Asal-usul, komposisi, dan jenis batuan"
+    },
+    {
+     "name": "Vulkanologi",
+     "desc": "Gunung api dan letusannya"
+    },
+    {
+     "name": "Seismologi",
+     "desc": "Gempa bumi dan gelombang seismik"
+    },
+    {
+     "name": "Paleontologi",
+     "desc": "Fosil dan kehidupan purba"
+    },
+    {
+     "name": "Stratigrafi",
+     "desc": "Lapisan batuan dan urutan waktunya"
+    },
+    {
+     "name": "Geomorfologi",
+     "desc": "Bentuk permukaan bumi dan proses pembentuknya"
+    },
+    {
+     "name": "Sedimentologi",
+     "desc": "Endapan dan proses pengendapan"
+    },
+    {
+     "name": "Meteorologi",
+     "desc": "Cuaca dan proses di atmosfer"
+    },
+    {
+     "name": "Klimatologi",
+     "desc": "Pola iklim jangka panjang dan perubahannya"
+    },
+    {
+     "name": "Oseanografi",
+     "desc": "Laut: arus, gelombang, kimia, dan dasarnya"
+    },
+    {
+     "name": "Hidrologi",
+     "desc": "Siklus, sebaran, dan pergerakan air"
+    },
+    {
+     "name": "Glasiologi",
+     "desc": "Es, gletser, dan lapisan es kutub"
+    },
+    {
+     "name": "Ilmu Tanah",
+     "desc": "Pembentukan, sifat, dan klasifikasi tanah"
+    },
+    {
+     "name": "Geografi Fisik",
+     "desc": "Pola keruangan unsur alam di permukaan bumi"
+    },
+    {
+     "name": "Geodesi",
+     "desc": "Bentuk, ukuran, dan medan gravitasi bumi"
+    },
+    {
+     "name": "Kartografi",
+     "desc": "Seni dan ilmu membuat peta"
+    },
+    {
+     "name": "Penginderaan Jauh",
+     "desc": "Mengamati bumi dari satelit dan pesawat"
+    },
+    {
+     "name": "Sistem Informasi Geografis",
+     "desc": "Mengolah dan menganalisis data berbasis lokasi"
+    },
+    {
+     "name": "Ilmu Lingkungan",
+     "desc": "Interaksi manusia dengan lingkungan alam"
+    },
+    {
+     "name": "Ilmu Atmosfer",
+     "desc": "Komposisi, lapisan, dan dinamika udara"
+    },
+    {
+     "name": "Limnologi",
+     "desc": "Danau, sungai, dan perairan darat"
+    },
+    {
+     "name": "Speleologi",
+     "desc": "Gua dan sistem bawah tanah"
+    },
+    {
+     "name": "Ilmu Kebencanaan",
+     "desc": "Memahami dan mengurangi risiko bencana alam"
+    },
+    {
+     "name": "Paleoklimatologi",
+     "desc": "Iklim bumi di masa lampau"
+    }
+   ]
+  },
+  {
+   "k": "eko",
+   "name": "Ekonomi, Bisnis & Manajemen",
+   "glyph": "¤",
+   "hue": 50,
+   "desc": "Sumber daya terbatas, pasar, uang, dan organisasi",
+   "items": [
+    {
+     "name": "Mikroekonomi",
+     "desc": "Keputusan rumah tangga dan perusahaan di pasar"
+    },
+    {
+     "name": "Makroekonomi",
+     "desc": "Ekonomi nasional: inflasi, pertumbuhan, dan pengangguran"
+    },
+    {
+     "name": "Ekonometrika",
+     "desc": "Statistika untuk menguji teori ekonomi dengan data"
+    },
+    {
+     "name": "Ekonomi Perilaku",
+     "desc": "Psikologi di balik keputusan ekonomi manusia"
+    },
+    {
+     "name": "Ekonomi Pembangunan",
+     "desc": "Pertumbuhan dan pengentasan kemiskinan di negara berkembang"
+    },
+    {
+     "name": "Ekonomi Internasional",
+     "desc": "Perdagangan dan keuangan antarnegara"
+    },
+    {
+     "name": "Ekonomi Lingkungan",
+     "desc": "Nilai ekonomi alam dan biaya polusi"
+    },
+    {
+     "name": "Ekonomi Syariah",
+     "desc": "Kegiatan ekonomi berdasarkan prinsip Islam"
+    },
+    {
+     "name": "Ekonomi Publik",
+     "desc": "Pajak, subsidi, dan belanja pemerintah"
+    },
+    {
+     "name": "Ilmu Keuangan",
+     "desc": "Pengelolaan uang, investasi, dan risiko"
+    },
+    {
+     "name": "Akuntansi",
+     "desc": "Pencatatan, pelaporan, dan pemeriksaan keuangan"
+    },
+    {
+     "name": "Manajemen",
+     "desc": "Merencanakan, mengorganisasi, dan memimpin organisasi"
+    },
+    {
+     "name": "Pemasaran",
+     "desc": "Memahami pelanggan dan menciptakan nilai bagi mereka"
+    },
+    {
+     "name": "Manajemen Sumber Daya Manusia",
+     "desc": "Rekrutmen, pengembangan, dan kesejahteraan karyawan"
+    },
+    {
+     "name": "Manajemen Operasi",
+     "desc": "Proses produksi barang dan jasa"
+    },
+    {
+     "name": "Manajemen Rantai Pasok",
+     "desc": "Aliran barang dari pemasok hingga konsumen"
+    },
+    {
+     "name": "Kewirausahaan",
+     "desc": "Membangun usaha baru dan berinovasi"
+    },
+    {
+     "name": "Manajemen Strategis",
+     "desc": "Arah jangka panjang dan keunggulan bersaing organisasi"
+    },
+    {
+     "name": "Perbankan",
+     "desc": "Lembaga dan layanan keuangan perbankan"
+    },
+    {
+     "name": "Bisnis Internasional",
+     "desc": "Menjalankan bisnis lintas negara dan budaya"
+    },
+    {
+     "name": "Ekonomi Digital",
+     "desc": "Ekonomi platform, data, dan layanan daring"
+    },
+    {
+     "name": "Sejarah Ekonomi",
+     "desc": "Perkembangan ekonomi dari masa ke masa"
+    },
+    {
+     "name": "Ekonomi Kesehatan",
+     "desc": "Pembiayaan dan alokasi sumber daya kesehatan"
+    },
+    {
+     "name": "Perpajakan",
+     "desc": "Sistem, aturan, dan kebijakan pajak"
+    }
+   ]
+  },
+  {
+   "k": "tan",
+   "name": "Pertanian, Pangan & Hewan",
+   "glyph": "⚘︎",
+   "hue": 75,
+   "desc": "Menumbuhkan pangan, merawat hewan, dan menjaga hutan",
+   "items": [
+    {
+     "name": "Agronomi",
+     "desc": "Budidaya tanaman pangan dan pengelolaan lahan"
+    },
+    {
+     "name": "Hortikultura",
+     "desc": "Buah, sayur, tanaman obat, dan tanaman hias"
+    },
+    {
+     "name": "Pemuliaan Tanaman",
+     "desc": "Menghasilkan varietas tanaman unggul"
+    },
+    {
+     "name": "Proteksi Tanaman",
+     "desc": "Hama, penyakit, dan gulma tanaman"
+    },
+    {
+     "name": "Peternakan",
+     "desc": "Budidaya hewan ternak"
+    },
+    {
+     "name": "Kedokteran Hewan",
+     "desc": "Kesehatan dan penyakit hewan"
+    },
+    {
+     "name": "Perikanan",
+     "desc": "Penangkapan dan pengelolaan sumber daya ikan"
+    },
+    {
+     "name": "Akuakultur",
+     "desc": "Budidaya ikan, udang, dan organisme air lainnya"
+    },
+    {
+     "name": "Kehutanan",
+     "desc": "Pengelolaan dan pelestarian hutan"
+    },
+    {
+     "name": "Agroekologi",
+     "desc": "Menerapkan prinsip ekologi dalam pertanian"
+    },
+    {
+     "name": "Ilmu Pangan",
+     "desc": "Komposisi, keamanan, dan mutu bahan pangan"
+    },
+    {
+     "name": "Teknologi Pangan",
+     "desc": "Teknik mengolah dan mengawetkan makanan"
+    },
+    {
+     "name": "Agribisnis",
+     "desc": "Ekonomi dan bisnis di sektor pertanian"
+    },
+    {
+     "name": "Apikultur",
+     "desc": "Budidaya lebah dan produk madu"
+    },
+    {
+     "name": "Serikultur",
+     "desc": "Budidaya ulat sutra"
+    },
+    {
+     "name": "Teknik Pertanian",
+     "desc": "Mesin, irigasi, dan sistem untuk pertanian"
+    },
+    {
+     "name": "Agroklimatologi",
+     "desc": "Hubungan cuaca dan iklim dengan pertanian"
+    },
+    {
+     "name": "Pertanian Presisi",
+     "desc": "Sensor, drone, dan data untuk bertani lebih efisien"
+    },
+    {
+     "name": "Pertanian Tanpa Tanah",
+     "desc": "Hidroponik, aeroponik, dan akuaponik"
+    },
+    {
+     "name": "Ilmu Fermentasi",
+     "desc": "Mikroba pengubah rasa dan tekstur makanan"
+    },
+    {
+     "name": "Nutrisi Ternak",
+     "desc": "Pakan dan kebutuhan gizi hewan"
+    },
+    {
+     "name": "Pengelolaan Satwa Liar",
+     "desc": "Konservasi dan pengelolaan populasi hewan liar"
+    }
+   ]
+  },
+  {
+   "k": "hay",
+   "name": "Ilmu Hayati",
+   "glyph": "✿",
+   "hue": 115,
+   "desc": "Kehidupan dari molekul hingga ekosistem",
+   "items": [
+    {
+     "name": "Biologi Sel",
+     "desc": "Struktur dan fungsi sel"
+    },
+    {
+     "name": "Biologi Molekuler",
+     "desc": "DNA, RNA, protein, dan ekspresi gen"
+    },
+    {
+     "name": "Genetika",
+     "desc": "Pewarisan sifat dan variasi gen"
+    },
+    {
+     "name": "Genomika",
+     "desc": "Seluruh materi genetik suatu organisme"
+    },
+    {
+     "name": "Epigenetika",
+     "desc": "Perubahan ekspresi gen tanpa mengubah urutan DNA"
+    },
+    {
+     "name": "Biologi Evolusi",
+     "desc": "Asal-usul, perubahan, dan percabangan spesies"
+    },
+    {
+     "name": "Ekologi",
+     "desc": "Hubungan makhluk hidup dengan lingkungannya"
+    },
+    {
+     "name": "Botani",
+     "desc": "Tumbuhan"
+    },
+    {
+     "name": "Zoologi",
+     "desc": "Hewan"
+    },
+    {
+     "name": "Mikrobiologi",
+     "desc": "Bakteri, arkea, dan mikroorganisme lain"
+    },
+    {
+     "name": "Virologi",
+     "desc": "Virus dan cara kerjanya"
+    },
+    {
+     "name": "Mikologi",
+     "desc": "Jamur"
+    },
+    {
+     "name": "Entomologi",
+     "desc": "Serangga"
+    },
+    {
+     "name": "Ornitologi",
+     "desc": "Burung"
+    },
+    {
+     "name": "Herpetologi",
+     "desc": "Reptil dan amfibi"
+    },
+    {
+     "name": "Iktiologi",
+     "desc": "Ikan"
+    },
+    {
+     "name": "Mamalogi",
+     "desc": "Mamalia"
+    },
+    {
+     "name": "Primatologi",
+     "desc": "Primata dan perilakunya"
+    },
+    {
+     "name": "Biologi Kelautan",
+     "desc": "Kehidupan di laut"
+    },
+    {
+     "name": "Anatomi",
+     "desc": "Struktur tubuh makhluk hidup"
+    },
+    {
+     "name": "Fisiologi",
+     "desc": "Fungsi organ dan sistem tubuh"
+    },
+    {
+     "name": "Biologi Perkembangan",
+     "desc": "Proses dari satu sel menjadi organisme utuh"
+    },
+    {
+     "name": "Neurosains",
+     "desc": "Sistem saraf dan otak"
+    },
+    {
+     "name": "Imunologi",
+     "desc": "Sistem kekebalan tubuh"
+    },
+    {
+     "name": "Etologi",
+     "desc": "Perilaku hewan di alam"
+    },
+    {
+     "name": "Taksonomi",
+     "desc": "Penamaan dan pengelompokan makhluk hidup"
+    },
+    {
+     "name": "Bioinformatika",
+     "desc": "Analisis data biologis dengan komputasi"
+    },
+    {
+     "name": "Biologi Sistem",
+     "desc": "Jaringan interaksi biologis sebagai satu kesatuan"
+    },
+    {
+     "name": "Biologi Sintetis",
+     "desc": "Merancang dan membangun sistem biologis baru"
+    },
+    {
+     "name": "Kronobiologi",
+     "desc": "Ritme biologis dan jam tubuh"
+    },
+    {
+     "name": "Histologi",
+     "desc": "Struktur mikroskopis jaringan"
+    },
+    {
+     "name": "Biologi Konservasi",
+     "desc": "Melindungi keanekaragaman hayati"
+    },
+    {
+     "name": "Parasitologi",
+     "desc": "Parasit dan hubungannya dengan inang"
+    }
+   ]
+  },
+  {
+   "k": "kim",
+   "name": "Kimia",
+   "glyph": "⌬",
+   "hue": 155,
+   "desc": "Zat, struktur molekul, dan reaksi yang mengubahnya",
+   "items": [
+    {
+     "name": "Kimia Organik",
+     "desc": "Senyawa berbasis karbon"
+    },
+    {
+     "name": "Kimia Anorganik",
+     "desc": "Senyawa logam, mineral, dan unsur non-karbon"
+    },
+    {
+     "name": "Kimia Fisik",
+     "desc": "Prinsip fisika di balik reaksi dan sifat zat"
+    },
+    {
+     "name": "Kimia Analitik",
+     "desc": "Mengidentifikasi dan mengukur kadar zat"
+    },
+    {
+     "name": "Biokimia",
+     "desc": "Reaksi kimia di dalam makhluk hidup"
+    },
+    {
+     "name": "Kimia Polimer",
+     "desc": "Molekul rantai panjang seperti plastik dan karet"
+    },
+    {
+     "name": "Kimia Kuantum",
+     "desc": "Mekanika kuantum untuk menjelaskan ikatan kimia"
+    },
+    {
+     "name": "Kimia Komputasi",
+     "desc": "Simulasi molekul dan reaksi dengan komputer"
+    },
+    {
+     "name": "Elektrokimia",
+     "desc": "Reaksi yang melibatkan aliran elektron, seperti baterai"
+    },
+    {
+     "name": "Fotokimia",
+     "desc": "Reaksi kimia yang dipicu cahaya"
+    },
+    {
+     "name": "Kimia Nuklir",
+     "desc": "Radioaktivitas dan reaksi inti atom"
+    },
+    {
+     "name": "Kimia Lingkungan",
+     "desc": "Zat kimia di udara, air, dan tanah"
+    },
+    {
+     "name": "Kimia Medisinal",
+     "desc": "Merancang dan menyintesis molekul obat"
+    },
+    {
+     "name": "Kimia Pangan",
+     "desc": "Komposisi dan reaksi kimia bahan makanan"
+    },
+    {
+     "name": "Kimia Material",
+     "desc": "Menyintesis material dengan sifat baru"
+    },
+    {
+     "name": "Kimia Supramolekul",
+     "desc": "Rakitan molekul lewat ikatan non-kovalen"
+    },
+    {
+     "name": "Geokimia",
+     "desc": "Komposisi kimia bumi dan batuan"
+    },
+    {
+     "name": "Astrokimia",
+     "desc": "Molekul dan reaksi di luar angkasa"
+    },
+    {
+     "name": "Kimia Hijau",
+     "desc": "Proses kimia yang minim limbah dan racun"
+    },
+    {
+     "name": "Katalisis",
+     "desc": "Mempercepat reaksi dengan katalis"
+    },
+    {
+     "name": "Kristalografi",
+     "desc": "Susunan atom di dalam kristal"
+    },
+    {
+     "name": "Spektroskopi",
+     "desc": "Interaksi materi dengan radiasi elektromagnetik"
+    },
+    {
+     "name": "Termokimia",
+     "desc": "Energi panas dalam reaksi kimia"
+    },
+    {
+     "name": "Kimia Forensik",
+     "desc": "Analisis kimia untuk barang bukti"
+    },
+    {
+     "name": "Kimia Aroma & Rasa",
+     "desc": "Molekul di balik bau dan cita rasa"
+    }
+   ]
+  },
+  {
+   "k": "inf",
+   "name": "Informatika & Komputasi",
+   "glyph": "λ",
+   "hue": 180,
+   "desc": "Informasi, algoritme, dan mesin yang mengolahnya",
+   "items": [
+    {
+     "name": "Algoritme & Struktur Data",
+     "desc": "Cara efisien menyimpan dan memproses data"
+    },
+    {
+     "name": "Rekayasa Perangkat Lunak",
+     "desc": "Merancang, membangun, dan merawat perangkat lunak"
+    },
+    {
+     "name": "Kecerdasan Artifisial",
+     "desc": "Mesin yang mampu bernalar dan memecahkan masalah"
+    },
+    {
+     "name": "Pembelajaran Mesin",
+     "desc": "Algoritme yang belajar dari data"
+    },
+    {
+     "name": "Pemrosesan Bahasa Alami",
+     "desc": "Komputer yang memahami dan menghasilkan bahasa manusia"
+    },
+    {
+     "name": "Visi Komputer",
+     "desc": "Komputer yang memahami gambar dan video"
+    },
+    {
+     "name": "Grafika Komputer",
+     "desc": "Membuat gambar, animasi, dan dunia 3D digital"
+    },
+    {
+     "name": "Interaksi Manusia-Komputer",
+     "desc": "Merancang antarmuka yang mudah dan nyaman dipakai"
+    },
+    {
+     "name": "Basis Data",
+     "desc": "Menyimpan dan mengelola data terstruktur"
+    },
+    {
+     "name": "Jaringan Komputer",
+     "desc": "Komunikasi antarkomputer dan internet"
+    },
+    {
+     "name": "Keamanan Siber",
+     "desc": "Melindungi sistem dan data dari serangan digital"
+    },
+    {
+     "name": "Sistem Operasi",
+     "desc": "Perangkat lunak pengelola perangkat keras"
+    },
+    {
+     "name": "Arsitektur Komputer",
+     "desc": "Desain prosesor, memori, dan perangkat keras"
+    },
+    {
+     "name": "Komputasi Terdistribusi",
+     "desc": "Banyak komputer bekerja sama menyelesaikan tugas"
+    },
+    {
+     "name": "Komputasi Kuantum",
+     "desc": "Komputasi dengan qubit dan superposisi"
+    },
+    {
+     "name": "Bahasa Pemrograman",
+     "desc": "Desain, teori, dan penerjemahan bahasa pemrograman"
+    },
+    {
+     "name": "Sains Data",
+     "desc": "Menggali wawasan dan pola dari data"
+    },
+    {
+     "name": "Sistem Informasi",
+     "desc": "Teknologi informasi untuk kebutuhan organisasi"
+    },
+    {
+     "name": "Komputasi Awan",
+     "desc": "Layanan komputasi lewat internet"
+    },
+    {
+     "name": "Pengembangan Game",
+     "desc": "Merancang dan membangun permainan digital"
+    },
+    {
+     "name": "Sistem Tertanam",
+     "desc": "Komputer kecil di dalam perangkat sehari-hari"
+    },
+    {
+     "name": "Realitas Virtual & Tertambah",
+     "desc": "Dunia digital imersif dan lapisan digital di dunia nyata"
+    }
+   ]
+  },
+  {
+   "k": "for",
+   "name": "Ilmu Formal",
+   "glyph": "∑",
+   "hue": 200,
+   "desc": "Matematika, logika, dan struktur abstrak",
+   "items": [
+    {
+     "name": "Aritmetika",
+     "desc": "Operasi dasar bilangan: tambah, kurang, kali, bagi"
+    },
+    {
+     "name": "Aljabar",
+     "desc": "Simbol dan aturan untuk memanipulasi persamaan"
+    },
+    {
+     "name": "Aljabar Linear",
+     "desc": "Vektor, matriks, dan transformasi linear"
+    },
+    {
+     "name": "Aljabar Abstrak",
+     "desc": "Grup, ring, field, dan struktur aljabar umum"
+    },
+    {
+     "name": "Teori Bilangan",
+     "desc": "Sifat bilangan bulat dan bilangan prima"
+    },
+    {
+     "name": "Geometri",
+     "desc": "Bentuk, ukuran, dan sifat ruang"
+    },
+    {
+     "name": "Topologi",
+     "desc": "Sifat ruang yang tetap meski diregangkan atau dibengkokkan"
+    },
+    {
+     "name": "Kalkulus",
+     "desc": "Perubahan kontinu: turunan dan integral"
+    },
+    {
+     "name": "Analisis Real",
+     "desc": "Fondasi ketat limit, kontinuitas, dan deret"
+    },
+    {
+     "name": "Analisis Kompleks",
+     "desc": "Fungsi dengan variabel bilangan kompleks"
+    },
+    {
+     "name": "Persamaan Diferensial",
+     "desc": "Persamaan yang melibatkan laju perubahan"
+    },
+    {
+     "name": "Kombinatorika",
+     "desc": "Menghitung susunan dan kemungkinan pilihan"
+    },
+    {
+     "name": "Teori Graf",
+     "desc": "Jaringan simpul dan sisi beserta sifatnya"
+    },
+    {
+     "name": "Teori Probabilitas",
+     "desc": "Matematika ketidakpastian dan peluang"
+    },
+    {
+     "name": "Statistika",
+     "desc": "Mengumpulkan, menganalisis, dan menafsirkan data"
+    },
+    {
+     "name": "Logika Matematika",
+     "desc": "Penalaran formal, pembuktian, dan kebenaran"
+    },
+    {
+     "name": "Teori Himpunan",
+     "desc": "Fondasi matematika tentang kumpulan objek"
+    },
+    {
+     "name": "Teori Kategori",
+     "desc": "Struktur matematika dan hubungan antar-struktur"
+    },
+    {
+     "name": "Matematika Diskrit",
+     "desc": "Objek terpisah-pisah seperti himpunan dan graf"
+    },
+    {
+     "name": "Analisis Numerik",
+     "desc": "Algoritme untuk menghampiri solusi matematis"
+    },
+    {
+     "name": "Optimasi",
+     "desc": "Mencari solusi terbaik di bawah batasan"
+    },
+    {
+     "name": "Teori Permainan",
+     "desc": "Strategi keputusan antarpemain yang rasional"
+    },
+    {
+     "name": "Teori Informasi",
+     "desc": "Mengukur, memampatkan, dan mengirim informasi"
+    },
+    {
+     "name": "Teori Komputasi",
+     "desc": "Batas apa yang bisa dan tidak bisa dihitung"
+    },
+    {
+     "name": "Kriptologi",
+     "desc": "Matematika penyandian dan pemecahan sandi"
+    },
+    {
+     "name": "Riset Operasi",
+     "desc": "Model matematis untuk keputusan yang efisien"
+    },
+    {
+     "name": "Teori Sistem",
+     "desc": "Perilaku sistem sebagai keseluruhan yang saling terkait"
+    },
+    {
+     "name": "Teori Chaos",
+     "desc": "Sistem deterministik yang sangat peka pada kondisi awal"
+    },
+    {
+     "name": "Ilmu Aktuaria",
+     "desc": "Matematika risiko untuk asuransi dan dana pensiun"
+    }
+   ]
+  },
+  {
+   "k": "fis",
+   "name": "Fisika & Astronomi",
+   "glyph": "☉",
+   "hue": 222,
+   "desc": "Materi, energi, ruang, waktu, dan alam semesta",
+   "items": [
+    {
+     "name": "Mekanika Klasik",
+     "desc": "Gerak benda dan gaya menurut hukum Newton"
+    },
+    {
+     "name": "Termodinamika",
+     "desc": "Panas, energi, dan entropi"
+    },
+    {
+     "name": "Elektromagnetisme",
+     "desc": "Listrik, magnet, dan cahaya sebagai gelombang"
+    },
+    {
+     "name": "Optika",
+     "desc": "Perilaku dan sifat cahaya"
+    },
+    {
+     "name": "Akustika",
+     "desc": "Bunyi dan getaran mekanis"
+    },
+    {
+     "name": "Mekanika Kuantum",
+     "desc": "Perilaku materi dan energi pada skala atom"
+    },
+    {
+     "name": "Relativitas",
+     "desc": "Ruang, waktu, dan gravitasi menurut Einstein"
+    },
+    {
+     "name": "Fisika Statistik",
+     "desc": "Perilaku sistem yang terdiri dari sangat banyak partikel"
+    },
+    {
+     "name": "Fisika Atom & Molekul",
+     "desc": "Struktur dan interaksi atom serta molekul"
+    },
+    {
+     "name": "Fisika Nuklir",
+     "desc": "Inti atom, fisi, dan fusi"
+    },
+    {
+     "name": "Fisika Partikel",
+     "desc": "Partikel elementer dan gaya fundamental"
+    },
+    {
+     "name": "Fisika Materi Terkondensasi",
+     "desc": "Sifat padatan, cairan, dan material kuantum"
+    },
+    {
+     "name": "Fisika Plasma",
+     "desc": "Gas terionisasi, wujud zat keempat"
+    },
+    {
+     "name": "Fisika Komputasi",
+     "desc": "Simulasi numerik fenomena fisika"
+    },
+    {
+     "name": "Biofisika",
+     "desc": "Prinsip fisika dalam sistem kehidupan"
+    },
+    {
+     "name": "Fisika Medis",
+     "desc": "Fisika untuk diagnosis dan terapi"
+    },
+    {
+     "name": "Geofisika",
+     "desc": "Fisika bumi: gempa, gravitasi, dan medan magnet"
+    },
+    {
+     "name": "Mekanika Fluida",
+     "desc": "Gerak cairan dan gas"
+    },
+    {
+     "name": "Fotonika",
+     "desc": "Pembangkitan, kendali, dan deteksi foton"
+    },
+    {
+     "name": "Metrologi",
+     "desc": "Ilmu pengukuran dan standar satuan"
+    },
+    {
+     "name": "Astronomi",
+     "desc": "Benda-benda langit dan fenomenanya"
+    },
+    {
+     "name": "Astrofisika",
+     "desc": "Fisika bintang, galaksi, dan materi antarbintang"
+    },
+    {
+     "name": "Kosmologi",
+     "desc": "Asal-usul, struktur, dan nasib alam semesta"
+    },
+    {
+     "name": "Ilmu Keplanetan",
+     "desc": "Planet, bulan, asteroid, dan tata surya"
+    },
+    {
+     "name": "Astrobiologi",
+     "desc": "Kemungkinan kehidupan di luar Bumi"
+    }
+   ]
+  },
+  {
+   "k": "ant",
+   "name": "Antardisiplin & Ilmu Masa Depan",
+   "glyph": "∞",
+   "hue": 245,
+   "desc": "Ilmu yang lahir di persimpangan banyak bidang",
+   "items": [
+    {
+     "name": "Ilmu Kognitif",
+     "desc": "Pikiran sebagai sistem pengolah informasi"
+    },
+    {
+     "name": "Neuropsikologi",
+     "desc": "Hubungan kerja otak dengan perilaku"
+    },
+    {
+     "name": "Ilmu Pembelajaran",
+     "desc": "Bagaimana manusia belajar paling efektif"
+    },
+    {
+     "name": "Ilmu Keberlanjutan",
+     "desc": "Memenuhi kebutuhan kini tanpa merugikan generasi mendatang"
+    },
+    {
+     "name": "Ilmu Sistem Kompleks",
+     "desc": "Pola yang muncul dari banyak bagian yang berinteraksi"
+    },
+    {
+     "name": "Sibernetika",
+     "desc": "Kendali dan komunikasi pada mesin dan makhluk hidup"
+    },
+    {
+     "name": "Studi Masa Depan",
+     "desc": "Skenario dan kemungkinan masa depan"
+    },
+    {
+     "name": "Etika Kecerdasan Artifisial",
+     "desc": "Dampak moral dan sosial kecerdasan artifisial"
+    },
+    {
+     "name": "Humaniora Digital",
+     "desc": "Metode komputasi untuk kajian budaya dan teks"
+    },
+    {
+     "name": "Ilmu Jaringan",
+     "desc": "Struktur jaringan sosial, biologis, dan teknologi"
+    },
+    {
+     "name": "Bioetika",
+     "desc": "Persoalan etis dalam kedokteran dan biologi"
+    },
+    {
+     "name": "Kajian Sains, Teknologi & Masyarakat",
+     "desc": "Interaksi sains dan teknologi dengan masyarakat"
+    },
+    {
+     "name": "Neuroekonomi",
+     "desc": "Kerja otak saat mengambil keputusan ekonomi"
+    },
+    {
+     "name": "Psikolinguistik",
+     "desc": "Cara otak memproses dan menghasilkan bahasa"
+    },
+    {
+     "name": "Etnobotani",
+     "desc": "Pemanfaatan tumbuhan oleh budaya lokal"
+    },
+    {
+     "name": "Astronautika",
+     "desc": "Penjelajahan dan kehidupan manusia di antariksa"
+    },
+    {
+     "name": "Biomimetika",
+     "desc": "Meniru rancangan alam untuk teknologi"
+    },
+    {
+     "name": "Ilmu Kesadaran",
+     "desc": "Kajian ilmiah tentang pengalaman sadar"
+    },
+    {
+     "name": "Studi Perdamaian & Konflik",
+     "desc": "Penyebab konflik dan jalan menuju damai"
+    },
+    {
+     "name": "Arkeoastronomi",
+     "desc": "Pengetahuan langit masyarakat kuno"
+    },
+    {
+     "name": "Neuroestetika",
+     "desc": "Kerja otak saat menikmati keindahan"
+    },
+    {
+     "name": "Psikologi Lingkungan",
+     "desc": "Hubungan manusia dengan ruang dan alam sekitarnya"
+    }
+   ]
+  },
+  {
+   "k": "hum",
+   "name": "Humaniora",
+   "glyph": "¶",
+   "hue": 268,
+   "desc": "Makna, nilai, bahasa, sejarah, dan keyakinan manusia",
+   "items": [
+    {
+     "name": "Filsafat",
+     "desc": "Pertanyaan mendasar tentang ada, tahu, dan nilai"
+    },
+    {
+     "name": "Metafisika",
+     "desc": "Hakikat realitas dan keberadaan"
+    },
+    {
+     "name": "Epistemologi",
+     "desc": "Hakikat, sumber, dan batas pengetahuan"
+    },
+    {
+     "name": "Etika",
+     "desc": "Baik dan buruk, benar dan salah dalam tindakan"
+    },
+    {
+     "name": "Estetika",
+     "desc": "Keindahan, selera, dan pengalaman seni"
+    },
+    {
+     "name": "Filsafat Ilmu",
+     "desc": "Metode dan dasar-dasar ilmu pengetahuan"
+    },
+    {
+     "name": "Filsafat Pikiran",
+     "desc": "Kesadaran dan hubungan pikiran dengan tubuh"
+    },
+    {
+     "name": "Ilmu Sejarah",
+     "desc": "Peristiwa dan perubahan kehidupan manusia di masa lalu"
+    },
+    {
+     "name": "Arkeologi",
+     "desc": "Masa lalu manusia lewat peninggalan benda"
+    },
+    {
+     "name": "Linguistik",
+     "desc": "Struktur dan penggunaan bahasa"
+    },
+    {
+     "name": "Fonetik & Fonologi",
+     "desc": "Bunyi bahasa dan sistem bunyinya"
+    },
+    {
+     "name": "Semantik",
+     "desc": "Makna kata dan kalimat"
+    },
+    {
+     "name": "Sosiolinguistik",
+     "desc": "Bahasa dalam konteks sosial"
+    },
+    {
+     "name": "Filologi",
+     "desc": "Naskah kuno dan sejarah teks"
+    },
+    {
+     "name": "Ilmu Sastra",
+     "desc": "Karya tulis kreatif dan cara menafsirkannya"
+    },
+    {
+     "name": "Sastra Bandingan",
+     "desc": "Membandingkan karya sastra lintas budaya"
+    },
+    {
+     "name": "Studi Agama",
+     "desc": "Agama, kepercayaan, dan praktiknya dalam masyarakat"
+    },
+    {
+     "name": "Teologi",
+     "desc": "Kajian sistematis tentang Tuhan dan iman"
+    },
+    {
+     "name": "Mitologi",
+     "desc": "Mitos dan cerita sakral berbagai budaya"
+    },
+    {
+     "name": "Ilmu Penerjemahan",
+     "desc": "Mengalihkan makna antarbahasa"
+    },
+    {
+     "name": "Retorika",
+     "desc": "Seni berbicara dan meyakinkan"
+    },
+    {
+     "name": "Semiotika",
+     "desc": "Tanda, simbol, dan cara makna diciptakan"
+    },
+    {
+     "name": "Hermeneutika",
+     "desc": "Teori dan metode penafsiran teks"
+    },
+    {
+     "name": "Sejarah Seni",
+     "desc": "Perkembangan seni sepanjang zaman"
+    },
+    {
+     "name": "Sejarah Ilmu",
+     "desc": "Bagaimana ilmu pengetahuan tumbuh dan berubah"
+    },
+    {
+     "name": "Kajian Klasik",
+     "desc": "Bahasa dan budaya Yunani-Romawi kuno"
+    },
+    {
+     "name": "Kajian Kawasan",
+     "desc": "Satu wilayah dunia secara menyeluruh"
+    },
+    {
+     "name": "Epigrafi",
+     "desc": "Prasasti dan tulisan kuno pada batu atau logam"
+    },
+    {
+     "name": "Leksikografi",
+     "desc": "Menyusun kamus"
+    }
+   ]
+  },
+  {
+   "k": "sos",
+   "name": "Ilmu Sosial & Perilaku",
+   "glyph": "⁂",
+   "hue": 290,
+   "desc": "Manusia sebagai individu, kelompok, dan masyarakat",
+   "items": [
+    {
+     "name": "Sosiologi",
+     "desc": "Masyarakat, kelompok, dan interaksi sosial"
+    },
+    {
+     "name": "Antropologi",
+     "desc": "Manusia dan kebudayaannya"
+    },
+    {
+     "name": "Psikologi",
+     "desc": "Pikiran dan perilaku manusia"
+    },
+    {
+     "name": "Psikologi Kognitif",
+     "desc": "Persepsi, perhatian, memori, dan berpikir"
+    },
+    {
+     "name": "Psikologi Perkembangan",
+     "desc": "Perubahan psikologis sepanjang hidup"
+    },
+    {
+     "name": "Psikologi Klinis",
+     "desc": "Asesmen dan terapi masalah psikologis"
+    },
+    {
+     "name": "Psikologi Sosial",
+     "desc": "Pengaruh orang lain pada pikiran dan perilaku"
+    },
+    {
+     "name": "Psikologi Industri & Organisasi",
+     "desc": "Perilaku manusia di tempat kerja"
+    },
+    {
+     "name": "Psikometri",
+     "desc": "Mengukur kemampuan dan sifat psikologis"
+    },
+    {
+     "name": "Ilmu Politik",
+     "desc": "Kekuasaan, pemerintahan, dan kebijakan"
+    },
+    {
+     "name": "Hubungan Internasional",
+     "desc": "Interaksi dan diplomasi antarnegara"
+    },
+    {
+     "name": "Administrasi Publik",
+     "desc": "Pengelolaan lembaga dan layanan pemerintah"
+    },
+    {
+     "name": "Kebijakan Publik",
+     "desc": "Merancang dan mengevaluasi kebijakan"
+    },
+    {
+     "name": "Geografi Manusia",
+     "desc": "Pola keruangan aktivitas manusia"
+    },
+    {
+     "name": "Demografi",
+     "desc": "Struktur, jumlah, dan dinamika penduduk"
+    },
+    {
+     "name": "Kriminologi",
+     "desc": "Kejahatan, penyebabnya, dan pencegahannya"
+    },
+    {
+     "name": "Ilmu Komunikasi",
+     "desc": "Proses penyampaian pesan antarmanusia"
+    },
+    {
+     "name": "Kesejahteraan Sosial",
+     "desc": "Mendampingi individu dan komunitas rentan"
+    },
+    {
+     "name": "Studi Pembangunan",
+     "desc": "Kemajuan sosial dan ekonomi suatu bangsa"
+    },
+    {
+     "name": "Studi Perkotaan",
+     "desc": "Kehidupan dan persoalan kota"
+    },
+    {
+     "name": "Kajian Budaya",
+     "desc": "Budaya populer, identitas, dan kekuasaan"
+    },
+    {
+     "name": "Kajian Gender",
+     "desc": "Peran dan relasi gender dalam masyarakat"
+    },
+    {
+     "name": "Etnografi",
+     "desc": "Mendeskripsikan budaya lewat pengamatan langsung"
+    },
+    {
+     "name": "Psikologi Positif",
+     "desc": "Kebahagiaan, makna hidup, dan kekuatan karakter"
+    }
+   ]
+  },
+  {
+   "k": "sen",
+   "name": "Seni & Desain",
+   "glyph": "♪",
+   "hue": 312,
+   "desc": "Ekspresi, keindahan, dan rancangan pengalaman",
+   "items": [
+    {
+     "name": "Seni Rupa",
+     "desc": "Lukis, patung, dan karya visual"
+    },
+    {
+     "name": "Musikologi",
+     "desc": "Musik: sejarah, teori, dan budayanya"
+    },
+    {
+     "name": "Teori Musik",
+     "desc": "Harmoni, ritme, melodi, dan struktur musik"
+    },
+    {
+     "name": "Etnomusikologi",
+     "desc": "Musik dalam konteks budaya, seperti gamelan"
+    },
+    {
+     "name": "Komposisi Musik",
+     "desc": "Menciptakan karya musik"
+    },
+    {
+     "name": "Seni Tari",
+     "desc": "Gerak tubuh sebagai ekspresi"
+    },
+    {
+     "name": "Seni Teater",
+     "desc": "Pertunjukan drama di atas panggung"
+    },
+    {
+     "name": "Kajian Film",
+     "desc": "Analisis dan sejarah sinema"
+    },
+    {
+     "name": "Sinematografi",
+     "desc": "Seni menangkap gambar bergerak"
+    },
+    {
+     "name": "Fotografi",
+     "desc": "Seni dan teknik menangkap cahaya"
+    },
+    {
+     "name": "Desain Grafis",
+     "desc": "Komunikasi visual lewat huruf, warna, dan gambar"
+    },
+    {
+     "name": "Desain Produk",
+     "desc": "Merancang benda yang berguna dan indah"
+    },
+    {
+     "name": "Desain Interior",
+     "desc": "Menata ruang di dalam bangunan"
+    },
+    {
+     "name": "Desain Busana",
+     "desc": "Pakaian, gaya, dan tren mode"
+    },
+    {
+     "name": "Desain Pengalaman Pengguna",
+     "desc": "Pengalaman orang saat memakai produk digital"
+    },
+    {
+     "name": "Animasi",
+     "desc": "Menghidupkan gambar lewat gerak"
+    },
+    {
+     "name": "Tipografi",
+     "desc": "Seni memilih dan menata huruf"
+    },
+    {
+     "name": "Kriya",
+     "desc": "Kerajinan tangan seperti batik, tenun, dan keramik"
+    },
+    {
+     "name": "Seni Media Baru",
+     "desc": "Seni digital dan interaktif"
+    },
+    {
+     "name": "Penulisan Kreatif",
+     "desc": "Menulis fiksi, puisi, dan naskah"
+    },
+    {
+     "name": "Arsitektur Lanskap",
+     "desc": "Merancang taman dan ruang luar"
+    },
+    {
+     "name": "Desain Suara",
+     "desc": "Merancang bunyi untuk film, game, dan produk"
+    },
+    {
+     "name": "Seni Pertunjukan Tradisional",
+     "desc": "Wayang, tari, dan teater rakyat"
+    },
+    {
+     "name": "Kuratorial",
+     "desc": "Menyusun dan menafsirkan pameran seni"
+    },
+    {
+     "name": "Teori Warna",
+     "desc": "Persepsi dan harmoni warna"
+    },
+    {
+     "name": "Seni Kuliner",
+     "desc": "Memasak sebagai ekspresi kreatif"
+    },
+    {
+     "name": "Perfumeri",
+     "desc": "Seni meracik wewangian"
+    }
+   ]
+  },
+  {
+   "k": "ter",
+   "name": "Ilmu Terapan & Profesi",
+   "glyph": "⚖︎",
+   "hue": 332,
+   "desc": "Hukum, pendidikan, informasi, dan profesi pelayanan",
+   "items": [
+    {
+     "name": "Ilmu Hukum",
+     "desc": "Aturan, keadilan, dan sistem hukum"
+    },
+    {
+     "name": "Hukum Pidana",
+     "desc": "Kejahatan dan sanksinya"
+    },
+    {
+     "name": "Hukum Perdata",
+     "desc": "Hubungan hukum antarwarga, seperti kontrak dan waris"
+    },
+    {
+     "name": "Hukum Tata Negara",
+     "desc": "Konstitusi dan lembaga-lembaga negara"
+    },
+    {
+     "name": "Hukum Internasional",
+     "desc": "Aturan yang mengikat antarnegara"
+    },
+    {
+     "name": "Hukum Bisnis",
+     "desc": "Aturan perdagangan dan perusahaan"
+    },
+    {
+     "name": "Ilmu Pendidikan",
+     "desc": "Teori dan praktik mengajar"
+    },
+    {
+     "name": "Andragogi",
+     "desc": "Cara orang dewasa belajar"
+    },
+    {
+     "name": "Teknologi Pendidikan",
+     "desc": "Teknologi untuk mendukung belajar"
+    },
+    {
+     "name": "Bimbingan & Konseling",
+     "desc": "Mendampingi perkembangan pribadi peserta didik"
+    },
+    {
+     "name": "Desain Instruksional",
+     "desc": "Merancang pengalaman belajar yang efektif"
+    },
+    {
+     "name": "Ilmu Perpustakaan & Informasi",
+     "desc": "Mengelola dan membuka akses ke informasi"
+    },
+    {
+     "name": "Kearsipan",
+     "desc": "Merawat dokumen dan rekaman sejarah"
+    },
+    {
+     "name": "Museologi",
+     "desc": "Pengelolaan koleksi dan museum"
+    },
+    {
+     "name": "Jurnalistik",
+     "desc": "Mencari, memverifikasi, dan menyajikan berita"
+    },
+    {
+     "name": "Hubungan Masyarakat",
+     "desc": "Membangun komunikasi dan citra organisasi"
+    },
+    {
+     "name": "Pariwisata",
+     "desc": "Perjalanan, destinasi, dan layanan wisata"
+    },
+    {
+     "name": "Gastronomi",
+     "desc": "Hubungan makanan, budaya, dan rasa"
+    },
+    {
+     "name": "Ilmu Keolahragaan",
+     "desc": "Latihan, performa, dan gerak manusia"
+    },
+    {
+     "name": "Ilmu Pertahanan",
+     "desc": "Strategi dan teknologi pertahanan negara"
+    },
+    {
+     "name": "Ergonomi",
+     "desc": "Menyesuaikan pekerjaan dengan kemampuan manusia"
+    },
+    {
+     "name": "Ilmu Forensik",
+     "desc": "Metode ilmiah untuk mengungkap barang bukti"
+    },
+    {
+     "name": "Ilmu Navigasi",
+     "desc": "Menentukan posisi dan rute perjalanan"
+    },
+    {
+     "name": "Aviasi",
+     "desc": "Operasi dan keselamatan penerbangan"
+    }
+   ]
+  }
+ ],
+ "quests": {
+  "Kimia Aroma & Rasa": {
+   "t": "aroma",
+   "x": "Cium kopi, kayu manis, atau kulit jeruk. Aroma adalah molekul mudah menguap yang ditangkap sekitar 400 jenis reseptor penciuman di hidungmu."
+  },
+  "Perfumeri": {
+   "t": "aroma",
+   "x": "Bandingkan dua aroma di dapur, misalnya vanili dan jahe. Gambarkan masing-masing dengan tiga kata. Kosakata aroma bisa dilatih."
+  },
+  "Meteorologi": {
+   "t": "aroma",
+   "x": "Buka jendela dan hirup udara. Bau khas setelah hujan (petrikor) sebagian berasal dari geosmin, senyawa buatan bakteri tanah."
+  },
+  "Botani": {
+   "t": "aroma",
+   "x": "Remas selembar daun harum (pandan, jeruk purut, atau kemangi) lalu cium. Tumbuhan menyimpan minyak atsiri di jaringannya."
+  },
+  "Gastronomi": {
+   "t": "aroma",
+   "x": "Cium satu per satu rempah yang ada: cengkih, pala, kunyit, atau kayu manis. Rempah Nusantara pernah mengubah peta perdagangan dunia."
+  },
+  "Fisiologi": {
+   "t": "rasa",
+   "x": "Tutup hidung, kunyah sepotong apel, lalu buka hidungmu. Rasa yang tiba-tiba muncul itu sebagian besar berasal dari aroma yang naik ke hidung dari mulut."
+  },
+  "Kimia Pangan": {
+   "t": "rasa",
+   "x": "Kecap sedikit garam, lalu gula, lalu setetes jeruk nipis. Asin, manis, asam: tiga dari lima rasa dasar (dua lainnya pahit dan umami)."
+  },
+  "Biokimia": {
+   "t": "rasa",
+   "x": "Kunyah sesuap nasi tawar 30 kali tanpa ditelan. Lama-lama terasa sedikit manis karena enzim amilase di ludah memecah pati menjadi gula."
+  },
+  "Seni Kuliner": {
+   "t": "rasa",
+   "x": "Makan satu suap makanan dengan mata terpejam dan perlahan. Hitung berapa lapisan rasa dan tekstur yang bisa kamu bedakan."
+  },
+  "Ilmu Fermentasi": {
+   "t": "rasa",
+   "x": "Cicipi tempe, kecap, atau yogurt. Rasa khasnya hasil kerja mikroba: kapang Rhizopus pada tempe, bakteri asam laktat pada yogurt."
+  },
+  "Neurosains": {
+   "t": "raba",
+   "x": "Sentuhkan dua ujung pena yang berdekatan ke ujung jari, lalu ke lengan bawah. Ujung jari bisa merasakan dua titik, lengan sering hanya merasakan satu."
+  },
+  "Teknik Material": {
+   "t": "raba",
+   "x": "Sentuh benda logam dan kayu di ruangan yang sama. Logam terasa lebih dingin karena lebih cepat menghantarkan panas tanganmu, padahal suhunya sama."
+  },
+  "Kriya": {
+   "t": "raba",
+   "x": "Pejamkan mata dan raba beberapa kain di sekitarmu. Tebak jenisnya hanya dari tekstur."
+  },
+  "Termodinamika": {
+   "t": "raba",
+   "x": "Gosok kedua telapak tangan dengan cepat selama 10 detik. Energi gerak berubah menjadi panas."
+  },
+  "Ilmu Tanah": {
+   "t": "raba",
+   "x": "Ambil sejumput tanah lembap dan gosok di antara jari. Pasir terasa kasar, lempung licin dan lengket. Begitulah ahli tanah menaksir tekstur di lapangan."
+  },
+  "Kardiologi": {
+   "t": "raba",
+   "x": "Raba nadi di pergelangan tanganmu selama 15 detik, lalu kalikan 4. Itulah denyut jantungmu per menit."
+  },
+  "Teori Musik": {
+   "t": "dengar",
+   "x": "Senandungkan satu nada panjang dengan mulut tertutup. Rasakan getarannya di bibir, hidung, dan dada."
+  },
+  "Akustika": {
+   "t": "dengar",
+   "x": "Pejamkan mata selama 30 detik. Hitung berapa sumber suara berbeda yang bisa kamu bedakan."
+  },
+  "Ilmu Keolahragaan": {
+   "t": "gerak",
+   "x": "Berdiri, regangkan tubuh ke atas selama 20 detik. Perhatikan otot mana yang menegang. Itu indra proprioseptif yang sedang bekerja."
+  },
+  "Optika": {
+   "t": "lihat",
+   "x": "Tatap satu gambar berwarna cerah (bukan lampu atau matahari) selama 20 detik, lalu lihat dinding putih. Bayangan berwarna kebalikan akan muncul sesaat."
+  },
+  "Psikologi Positif": {
+   "t": "gerak",
+   "x": "Sebutkan dalam hati tiga hal kecil yang kamu syukuri hari ini, lalu tarik napas panjang sekali."
+  }
+ }
+}

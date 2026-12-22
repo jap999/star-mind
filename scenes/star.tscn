@@ -1,0 +1,56 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/star.gd" id="1_star"]
+[ext_resource type="Script" path="res://scripts/well_ring.gd" id="2_ring"]
+[ext_resource type="Texture2D" path="res://assets/sprites/glow.png" id="3_glow"]
+[ext_resource type="Texture2D" path="res://assets/sprites/glow_small.png" id="4_core"]
+[ext_resource type="AnimationLibrary" path="res://assets/anim/star_animations.tres" id="5_anim"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_focus"]
+radius = 78.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_well"]
+radius = 220.0
+
+[node name="Star" type="Area2D"]
+collision_layer = 8
+collision_mask = 2
+monitorable = false
+script = ExtResource("1_star")
+
+[node name="FocusShape" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_focus")
+
+[node name="Glow" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_glow")
+
+[node name="Core" type="Sprite2D" parent="."]
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("4_core")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": ExtResource("5_anim")
+}
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+rect = Rect2(-260, -260, 520, 520)
+enable_node_path = NodePath("../AnimationPlayer")
+
+[node name="GravityWell" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 34
+monitorable = false
+gravity_space_override = 0
+gravity_point = true
+gravity_point_unit_distance = 100.0
+gravity_point_center = Vector2(0, 0)
+gravity = 500.0
+
+[node name="WellShape" type="CollisionShape2D" parent="GravityWell"]
+shape = SubResource("CircleShape2D_well")
+
+[node name="Ring" type="Node2D" parent="GravityWell"]
+visible = false
+script = ExtResource("2_ring")

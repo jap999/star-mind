@@ -1,0 +1,253 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/kabut_patroli.png" id="1_patroli"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kabut_waspada.png" id="2_waspada"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kabut_kejar.png" id="3_kejar"]
+[ext_resource type="Texture2D" path="res://assets/sprites/kabut_serap.png" id="4_serap"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_patroli_0"]
+atlas = ExtResource("1_patroli")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_patroli_1"]
+atlas = ExtResource("1_patroli")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_patroli_2"]
+atlas = ExtResource("1_patroli")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_patroli_3"]
+atlas = ExtResource("1_patroli")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_patroli_4"]
+atlas = ExtResource("1_patroli")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_patroli_5"]
+atlas = ExtResource("1_patroli")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_patroli_6"]
+atlas = ExtResource("1_patroli")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_patroli_7"]
+atlas = ExtResource("1_patroli")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_waspada_0"]
+atlas = ExtResource("2_waspada")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_waspada_1"]
+atlas = ExtResource("2_waspada")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_waspada_2"]
+atlas = ExtResource("2_waspada")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_waspada_3"]
+atlas = ExtResource("2_waspada")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_waspada_4"]
+atlas = ExtResource("2_waspada")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_waspada_5"]
+atlas = ExtResource("2_waspada")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_waspada_6"]
+atlas = ExtResource("2_waspada")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_waspada_7"]
+atlas = ExtResource("2_waspada")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kejar_0"]
+atlas = ExtResource("3_kejar")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kejar_1"]
+atlas = ExtResource("3_kejar")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kejar_2"]
+atlas = ExtResource("3_kejar")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kejar_3"]
+atlas = ExtResource("3_kejar")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kejar_4"]
+atlas = ExtResource("3_kejar")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kejar_5"]
+atlas = ExtResource("3_kejar")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kejar_6"]
+atlas = ExtResource("3_kejar")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kejar_7"]
+atlas = ExtResource("3_kejar")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_serap_0"]
+atlas = ExtResource("4_serap")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_serap_1"]
+atlas = ExtResource("4_serap")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_serap_2"]
+atlas = ExtResource("4_serap")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_serap_3"]
+atlas = ExtResource("4_serap")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_serap_4"]
+atlas = ExtResource("4_serap")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_serap_5"]
+atlas = ExtResource("4_serap")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_serap_6"]
+atlas = ExtResource("4_serap")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_serap_7"]
+atlas = ExtResource("4_serap")
+region = Rect2(672, 0, 96, 96)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_patroli_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_patroli_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_patroli_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_patroli_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_patroli_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_patroli_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_patroli_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_patroli_7")
+}],
+"loop": true,
+"name": &"patroli",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_waspada_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_waspada_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_waspada_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_waspada_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_waspada_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_waspada_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_waspada_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_waspada_7")
+}],
+"loop": true,
+"name": &"waspada",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kejar_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kejar_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kejar_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kejar_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kejar_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kejar_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kejar_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kejar_7")
+}],
+"loop": true,
+"name": &"kejar",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_serap_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_serap_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_serap_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_serap_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_serap_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_serap_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_serap_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_serap_7")
+}],
+"loop": false,
+"name": &"serap",
+"speed": 12.0
+}]
