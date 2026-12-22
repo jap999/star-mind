@@ -1,9 +1,9 @@
-; Semesta Ilmu - Project Akhir Pemrograman Game A (IF21A10)
+; Star Mind - Project Akhir Pemrograman Game A (IF21A10)
 config_version=5
 
 [application]
 
-config/name="Semesta Ilmu"
+config/name="Star Mind"
 config/description="Game eksplorasi 2D galaksi 394 cabang ilmu dengan mekanik pengulangan berjarak."
 config/version="1.0.0"
 run/main_scene="res://scenes/main.tscn"

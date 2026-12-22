@@ -1,4 +1,4 @@
-# Pengujian, Optimasi, dan Log *Bug* — Semesta Ilmu (Godot 4.7)
+# Pengujian, Optimasi, dan Log *Bug* — Star Mind (Godot 4.7)
 
 Dokumen ini mencatat hasil pengujian dan perbaikan selama port prototipe HTML5 ke Godot.
 Jenis *bug* mengikuti materi Pertemuan 14 (Bug pada Game). Parameter kinerja mengikuti
@@ -47,7 +47,7 @@ Teknik optimasi yang dipakai:
 
 ## 3. Uji *build* dan tampilan
 
-*Build* Windows (`SemestaIlmu.exe`, satu berkas) menjalankan uji otomatis yang sama dengan hasil 52/52 lulus, baik tanpa jendela maupun berjendela (OpenGL 3.3, GPU AMD Radeon). *Build* Web dijalankan di peramban (WebGL 2.0, *single-threaded*): layar mulai, pengisian nama, terbang dengan klik, dan Atlas berjalan tanpa *error* di konsol.
+*Build* Windows (`StarMind.exe`, satu berkas) menjalankan uji otomatis yang sama dengan hasil 52/52 lulus, baik tanpa jendela maupun berjendela (OpenGL 3.3, GPU AMD Radeon). *Build* Web dijalankan di peramban (WebGL 2.0, *single-threaded*): layar mulai, pengisian nama, terbang dengan klik, dan Atlas berjalan tanpa *error* di konsol.
 
 ### Tampilan pada berbagai resolusi
 

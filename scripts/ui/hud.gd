@@ -306,7 +306,7 @@ func _build_start() -> void:
 	start_panel.add_child(card)
 	var v := UIKit.vbox(12)
 	card.add_child(v)
-	v.add_child(_label("SEMESTA ILMU", 44, GOLD))
+	v.add_child(_label("STAR MIND", 44, GOLD))
 	v.add_child(UIKit.label("Jelajahi galaksi 394 cabang ilmu, lalu jaga setiap bintang tetap menyala lewat ulangan berjarak.", 17, MUTED, true))
 	v.add_child(_label("Nama pengguna", 15, MUTED))
 	name_edit = LineEdit.new()

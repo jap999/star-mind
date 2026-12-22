@@ -1,4 +1,4 @@
-# Semesta Ilmu (Godot 4)
+# Star Mind (Godot 4)
 
 Game eksplorasi 2D: pemain menjadi percikan cahaya yang menjelajahi galaksi berisi
 394 cabang ilmu dalam 15 rumpun, menyalakan bintang, lalu menjaganya tetap terang
